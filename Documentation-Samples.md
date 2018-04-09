@@ -1,7 +1,7 @@
 Welcome to the docs wiki!
 
 Inline-style: 
-![alt text](Hello Everyone "Logo Title Text 1")
+![alt text]("Hello Everyone" "Logo Title Text 1")
 
 Reference-style: 
 ![alt text][logo]
